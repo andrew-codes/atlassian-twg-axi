@@ -1044,10 +1044,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["cross-spawn", [\
-      ["npm:7.0.6", {\
-        "packageLocation": "./.yarn/cache/cross-spawn-npm-7.0.6-264bddf921-053ea8b213.zip/node_modules/cross-spawn/",\
+      ["npm:7.1.2", {\
+        "packageLocation": "./.yarn/cache/cross-spawn-npm-7.1.2-245e411f90-cecdc14ace.zip/node_modules/cross-spawn/",\
         "packageDependencies": [\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["path-key", "npm:3.1.1"],\
           ["shebang-command", "npm:2.0.0"],\
           ["which", "npm:2.0.2"]\
@@ -1146,7 +1146,7 @@ const RAW_RUNTIME_STATE =
           ["@types/estree", "npm:1.0.9"],\
           ["@types/jiti", null],\
           ["ajv", "npm:6.15.0"],\
-          ["cross-spawn", "npm:7.0.6"],\
+          ["cross-spawn", "npm:7.1.2"],\
           ["debug", "virtual:2ed0814e144e031e4d88e9e132d455f02399bfd8597541ff0fd6b26c3f576c48280865416cf6f9266947f53f58d49d755a71789ebfa2faf61c00a4985b021ce1#npm:4.4.3"],\
           ["escape-string-regexp", "npm:4.0.0"],\
           ["eslint", "virtual:48fdea9c70dd6928d109793bf0be492dbef22dca561da9126c39fb35f8c888ca563607fe7479d2f4ff09dc2c05b4afa95061114033224cd75de2b09d5cd82365#npm:10.11.0"],\
